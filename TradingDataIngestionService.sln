@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TradingDataIngestionService", "TradingDataIngestionService\TradingDataIngestionService.csproj", "{64ECC4A3-CAC6-415B-A515-126593E45BEE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{64ECC4A3-CAC6-415B-A515-126593E45BEE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{64ECC4A3-CAC6-415B-A515-126593E45BEE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{64ECC4A3-CAC6-415B-A515-126593E45BEE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{64ECC4A3-CAC6-415B-A515-126593E45BEE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A1FA9CBA-7F2C-49A9-AE09-8D4B14B1C252}
+	EndGlobalSection
+EndGlobal
